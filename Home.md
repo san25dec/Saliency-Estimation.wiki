@@ -18,7 +18,7 @@ The algorithm consists of the following steps:
 
 The pipeline is shown below: 
 
-~[](https://github.com/san25dec/Saliency-Estimation/Report/pipeline.png)
+![](https://github.com/san25dec/Saliency-Estimation/blob/master/Report/pipeline.png)
 
 We improved the saliency multi-level fusion step, to obtain marginal improvements over the original technique. The results have been expounded in depth in the report attached in this repository.
 
@@ -28,11 +28,11 @@ The PR curves were plotted for the MSRA-B and SED1 datasets.
 
 ## MSRA-B PR-Curve
 
-![](https://github.com/san25dec/Saliency-Estimation/Report/MSRA-B_PRCurve.jpg)
+![](https://github.com/san25dec/Saliency-Estimation/blob/master/Report/MSRA-B_PRCurve.jpg)
 
 ## SED1 PR-Curve
 
-![](https://github.com/san25dec/Saliency-Estimation/Report/SED1_PRCurve.jpg)
+![](https://github.com/san25dec/Saliency-Estimation/blob/master/Report/SED1_PRCurve.jpg)
 
 # References
 
